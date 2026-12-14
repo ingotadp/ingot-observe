@@ -10,6 +10,10 @@
 
 # Ingot - Observe
 
+[![CI](https://github.com/ingotadp/ingot-observe/actions/workflows/lint.yml/badge.svg)](https://github.com/ingotadp/ingot-observe/actions/workflows/lint.yml)
+[![Security Gate](https://github.com/ingotadp/ingot-observe/actions/workflows/security-gate.yml/badge.svg)](https://github.com/ingotadp/ingot-observe/actions/workflows/security-gate.yml)
+[![Licence: MIT](https://img.shields.io/badge/Licence-MIT-green.svg)](https://github.com/ingotadp/ingot-observe/blob/main/LICENSE)
+
 <div align="justify">
 
 > Pipeline telemetry, metrics scraping, and deployment health monitoring for IngotADP.   
