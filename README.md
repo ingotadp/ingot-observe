@@ -48,6 +48,7 @@ ingot-observe/
 | `lint.yml` | Pull Request | Runs `terraform fmt`, `terraform validate`, and static linting across `environments/` and `modules/`. |
 | `security-gate.yml` | Pull Request | Invokes the reusable `ingot-secure` gate (OPA/Conftest Rego policies, Trivy IaC scan, and Gitleaks). |
 | `plan.yml` | Pull Request | Generates a speculative Terraform plan against the observability remote state backend. |
+| `apply.yml` | Push / Dispatch | Validates the compiled plan with Conftest and deploys the telemetry sink infrastructure. |
 
 # Licence
 
